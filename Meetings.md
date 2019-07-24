@@ -9,24 +9,25 @@ Members attended: Everyone <br>
 
 Description: <br>
 * 3:00 Introduction - Understanding the project.
-* 4:00 Developing WBS + Design
-* 5:30 End meeting
 
-* Programming conventions:
-1. Please comment your code. Please.
-2. Pascel cases for class names, Camel cases for variable + methods
+* Programming 
+    1. Please comment your code. Please.
+    2. Pascal cases for class names, Camel cases for variable + methods
+    3. Only poo emojis allowed
 
 * Github rules: 
-1. Commit messages address issues number(s)
-2. Do not merge directly - use pull requests for review
-3. User stories is a subset of issues (i guess)
-4. Use branches please (remember to prune your branches)
-5. Do consistent null checks
-6. Asserts are good - regular code to test
+    1. Commit messages address issues number(s)
+    2. Do not merge directly - use pull requests for review
+    3. User stories is a subset of issues (i guess)
+    4. Use branches please (remember to prune your branches)
+    5. Do consistent null checks
+    6. Asserts are good - regular code to test
 
 * What will we use? 
-1. Java + JavaFXML (scenebuilder)
-2. Notion
+    1. Java + JavaFXML (scenebuilder)
+    2. MVC Model
+    3. Preet's build tools
 
-* Developing plan - Developing work break structure
+
+* Developing plan
 
