@@ -9,11 +9,12 @@ Members attended: Everyone <br>
 
 Description: <br>
 * 3:00 Introduction - Understanding the project.
+* 4:00 Developing WBS + Design
+* 5:30 End meeting
 
 * Programming conventions:
 1. Please comment your code. Please.
 2. Pascel cases for class names, Camel cases for variable + methods
-3. Only poo emojis allowed
 
 * Github rules: 
 1. Commit messages address issues number(s)
@@ -25,6 +26,7 @@ Description: <br>
 
 * What will we use? 
 1. Java + JavaFXML (scenebuilder)
+2. Notion
 
-* Developing plan
+* Developing plan - Developing work break structure
 
