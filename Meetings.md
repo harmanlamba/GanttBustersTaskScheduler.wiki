@@ -1,6 +1,6 @@
 **MEETINGS** <br>
 _Date: 24/07/2019_ <br>
-_Time: 3:00 PM_ <br>
+_Time: 3:00 PM - 5:30 PM_ <br>
 _Topic: Planning Project 1_ <br>
 
 Members attended: Everyone <br> 
@@ -8,7 +8,9 @@ Members attended: Everyone <br>
 <hr>
 
 Description: <br>
-* 3:00 Introduction - Understanding the project.
+* 3:00 Introduction - Understanding the project + Group rules
+* 4:30 Developing plan - WBS tasks
+* 5:30 End of meeting
 
 * Programming 
     1. Please comment your code. Please.
@@ -27,7 +29,3 @@ Description: <br>
     1. Java + JavaFXML (scenebuilder)
     2. MVC Model
     3. Preet's build tools
-
-
-* Developing plan
-
