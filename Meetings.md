@@ -1,11 +1,9 @@
-**MEETINGS** <br>
+**Meeting 1** <br>
 _Date: 24/07/2019_ <br>
 _Time: 3:00 PM - 5:30 PM_ <br>
 _Topic: Planning Project 1_ <br>
 
 Members attended: Everyone <br> 
-
-<hr>
 
 Description: <br>
 * 3:00 Introduction - Understanding the project + Group rules
@@ -29,3 +27,16 @@ Description: <br>
     1. Java + JavaFXML (scenebuilder)
     2. MVC Model
     3. Preet's build tools
+
+<hr>
+
+**Meeting 2** <br>
+_Date: 25/07/2019_ <br>
+_Time: 10:00 AM - 12:00 PM_ <br>
+_Topic: Planning Project 2_ <br>
+
+Members attended: Harman, Jainal, Gargi, Salma, Eric<br> 
+
+Description: <br>
+* 10:00 - Developing WBS
+* 11:00 - Developing Network Diagram
