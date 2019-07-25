@@ -40,3 +40,5 @@ Members attended: Harman, Jainal, Gargi, Salma, Eric<br>
 Description: <br>
 * 10:00 - Developing WBS
 * 11:00 - Developing Network Diagram
+
+
