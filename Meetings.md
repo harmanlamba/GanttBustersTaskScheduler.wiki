@@ -13,7 +13,7 @@ Description: <br>
 * Programming 
     1. Please comment your code. Please.
     2. Pascal cases for class names, Camel cases for variable + methods
-    3. Do _UPPERCASE field names for this.FIELD implementations
+    3. Do _camelCase field names for this.FIELD implementations
 
 * Github rules: 
     1. Commit messages address issues number(s)
