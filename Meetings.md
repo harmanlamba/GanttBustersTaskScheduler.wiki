@@ -54,4 +54,5 @@ Important Notes for the next meeting and dates:
 3. Main Goal of the next meeting is to finish the Gantt Chart, decide upon on a team leader, and start the work allocation in order to stay up to date with the plan in action.
 
 **Minutes Taken By:** Harman
+<hr>
 
