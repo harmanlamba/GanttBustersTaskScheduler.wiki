@@ -41,4 +41,5 @@ Description: <br>
 * 10:00 - Developing WBS
 * 11:00 - Developing Network Diagram
 
-
+Basic Summary of the meetings: 
+1. test
