@@ -28,6 +28,8 @@ Description: <br>
     2. MVC Model
     3. Preet's build tools
 
+*Minutes Taken By:* Eric
+
 <hr>
 
 **Meeting 2** <br>
@@ -42,4 +44,14 @@ Description: <br>
 * 11:00 - Developing Network Diagram
 
 Basic Summary of the meetings: 
-1. test
+1. WBS was defined on the whiteboard and is now being electronically created by @Jainal 
+2. Based on the WBS @Jainal, @Salma, @Gargi, and @Harman created the essential items to be displayed on the flow graph
+3. The Network Flow Graph is electronically being created by @Salma
+
+Important Notes for the next meeting and dates: 
+1. Next meeting has-beens scheduled for Friday 26th 15:00 - 17:00 at 55 Symonds Street
+2. No prior work has to be done apart from what has been allocated
+3. Main Goal of the next meeting is to finish the Gantt Chart, decide upon on a team leader, and start the work allocation in order to stay up to date with the plan in action.
+
+*Minutes Taken By:* Harman
+
