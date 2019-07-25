@@ -28,7 +28,7 @@ Description: <br>
     2. MVC Model
     3. Preet's build tools
 
-*Minutes Taken By:* Eric
+**Minutes Taken By:** Eric
 
 <hr>
 
@@ -53,5 +53,5 @@ Important Notes for the next meeting and dates:
 2. No prior work has to be done apart from what has been allocated
 3. Main Goal of the next meeting is to finish the Gantt Chart, decide upon on a team leader, and start the work allocation in order to stay up to date with the plan in action.
 
-*Minutes Taken By:* Harman
+**Minutes Taken By:** Harman
 
