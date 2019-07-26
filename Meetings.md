@@ -70,6 +70,16 @@ Notes:
 2. Make sure tasks are consistent, makes sense and minimal tasks
 3. Establish Essential external java libraries for algorithm implementation DIFFERENT to GUI implementation libraries
 
+Task Allocation by Next Meeting (28/07/2019)
+1. **Jainal:** Help @Harman with the WBS write up
+2. **Salma:** Finish Flow-Chart Color and grouping with @Gargi
+3. **Harman:** Create the Latex Document (with the essential PDF libraries) and share it with the team. Write up the introduction and help @Jainal write up the justification for the WBS. 
+4. **Eric:** Write up of the Network Graph with @Preet
+5. **Preet:** Write up of the Network Graph with @Eric
+6. **Gargi:** Finish Flow-Chart Color and grouping with @Salma
+
+
+
 **Minutes Taken By:** Eric
 
 <hr>
