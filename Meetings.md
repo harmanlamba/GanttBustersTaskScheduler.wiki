@@ -68,6 +68,7 @@ Basic Summary:
 Notes:
 1. Make sure to not break waterfall process - debugging of single features allowed
 2. Make sure tasks are consistent, makes sense and minimal tasks
+3. Establish Essential external java libraries for algorithm implementation DIFFERENT to GUI implementation libraries
 
 **Minutes Taken By:** Eric
 
