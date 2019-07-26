@@ -57,4 +57,30 @@ Important Notes for the next meeting and dates:
 5. Another important question to consider is when the requirements says to contrast both the algorithm running in parrallelism vs not does the GUI run both at the same time, or one and then the other? This then relates to the run time (i.e. What if one takes 30 min? Do we just disable the secondary portion of the GUI?) 
 
 **Minutes Taken By:** Harman
+
 <hr>
+
+**Meeting 3** <br>
+_Date: 26/07/2019_ <br>
+_Time: 3:00 PM - 5:00 PM_ <br>
+_Topic: Planning Project 3_ <br>
+
+Members attended: Everyone <br> 
+
+Description: <br>
+* 3:00 - Re-iterating WBS
+
+Basic Summary:
+1. Spreading "sub-tasks" of WBS into appropriate sections
+2. Adding more tasks and re-imagining tasks of future project operation
+3. Undergo more design decisions - specially implementation of GUI, multi-threading
+4. Completing Gantt chart 
+
+Notes:
+1. Make sure to not break waterfall process - debugging of single features allowed
+2. Make sure tasks are consistent, makes sense and minimal tasks
+
+**Minutes Taken By:** Eric
+
+<hr>
+
