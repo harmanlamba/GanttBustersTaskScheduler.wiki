@@ -5,11 +5,6 @@ _Topic: Planning Project 1_ <br>
 
 Members attended: Everyone <br> 
 
-Description: <br>
-* 3:00 Introduction - Understanding the project + Group rules
-* 4:30 Developing plan - WBS tasks
-* 5:30 End of meeting
-
 * Programming 
     1. Please comment your code. Please.
     2. Pascal cases for class names, Camel cases for variable + methods
@@ -40,10 +35,6 @@ _Topic: Planning Project 2_ <br>
 
 Members attended: Harman, Jainal, Gargi, Salma, Eric<br> 
 
-Description: <br>
-* 10:00 - Developing WBS
-* 11:00 - Developing Network Diagram
-
 Basic Summary of the meetings: 
 1. WBS was defined on the whiteboard and is now being electronically created by @Jainal 
 2. Based on the WBS @Jainal, @Salma, @Gargi, and @Harman created the essential items to be displayed on the flow graph
@@ -67,14 +58,12 @@ _Topic: Planning Project 3_ <br>
 
 Members attended: Everyone <br> 
 
-Description: <br>
-* 3:00 - Re-iterating WBS
-
 Basic Summary:
 1. Spreading "sub-tasks" of WBS into appropriate sections
 2. Adding more tasks and re-imagining tasks of future project operation
 3. Undergo more design decisions - specially implementation of GUI, multi-threading
-4. Completing Gantt chart 
+4. Completing WBS & Network diagram
+5. Developing Gantt chart 
 
 Notes:
 1. Make sure to not break waterfall process - debugging of single features allowed
