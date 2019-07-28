@@ -63,7 +63,6 @@ Basic Summary:
 2. Adding more tasks and re-imagining tasks of future project operation
 3. Undergo more design decisions - specially implementation of GUI, multi-threading
 4. Completing WBS & Network diagram
-5. Developing Gantt chart 
 
 Notes:
 1. Make sure to not break waterfall process - debugging of single features allowed
@@ -84,3 +83,27 @@ Task Allocation by Next Meeting (28/07/2019)
 
 <hr>
 
+**Meeting 4** <br>
+_Date: 28/07/2019_ <br>
+_Time: 12:00 PM +_ <br>
+_Topic: Planning Project 4_ <br>
+
+Members attended: Everyone <br>
+
+Basic Summary:
+1. Decisions made from design decisions of plans in WBS and network diagram including rewording, numbering, introducing GUI test procedure, changed dependencies in parallel.
+2. Developing Gantt chart - finishing Gantt chart 1.3
+3. Developing report + proof reading
+
+Notes:
+1. Section numbering required for gantt chart
+2. Tasks in plan are now using appropriate numbering according to main-tasks + each waterfall phase is numbered
+
+**Minutes Taken By:** Eric + Jainal
+
+<hr>
+
+**Meeting 5** <br>
+_Date: _ <br>
+_Time: _ <br>
+_Topic: _ <br>
