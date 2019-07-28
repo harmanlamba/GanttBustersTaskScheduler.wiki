@@ -99,6 +99,14 @@ Notes:
 1. Section numbering required for gantt chart
 2. Tasks in plan are now using appropriate numbering according to main-tasks + each waterfall phase is numbered
 
+Task Allocation by Next Meeting (29/07/2019)
+1. **Jainal:** Proof-read help @Harman with Latex formatting
+2. **Salma:** Proof-read and try making the report more concise
+3. **Harman:** Start to port the whole report to Latex and proofread and make the report more concise
+4. **Eric:** Proofread and make the report concise
+5. **Preet:** Write up of the Gantt Chart
+6. **Gargi:** Help @Preet with the Gantt Chart Write up
+
 **Minutes Taken By:** Eric + Jainal
 
 <hr>
