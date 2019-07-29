@@ -112,6 +112,15 @@ Task Allocation by Next Meeting (29/07/2019)
 <hr>
 
 **Meeting 5** <br>
-_Date: _ <br>
-_Time: _ <br>
-_Topic: _ <br>
+_Date: 29/07/2019 _ <br>
+_Time: 13:00 _ <br>
+_Topic: Proof Reading and A1 submission _ <br>
+
+Members attended: Everyone <br>
+
+Basic Summary:
+1.
+
+
+
+
