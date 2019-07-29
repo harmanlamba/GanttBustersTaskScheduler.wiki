@@ -112,15 +112,20 @@ Task Allocation by Next Meeting (29/07/2019)
 <hr>
 
 **Meeting 5** <br>
-_Date: 29/07/2019 _ <br>
-_Time: 13:00 _ <br>
-_Topic: Proof Reading and A1 submission _ <br>
+_Date: 29/07/2019_ <br>
+_Time: 13:00_ <br>
+_Topic: Proof Reading and A1 submission_ <br>
 
 Members attended: Everyone <br>
 
 Basic Summary:
-1.
+1. The team met together to proof-read and double check the final report with the document
+2. Some changes were made to the Work Breakdown Structure, Network Diagram, and the Gantt Chart which were then updated in the document. 
+ 
+Task Allocation
 
+
+**Minutes Taken By:** Harman
 
 
 
