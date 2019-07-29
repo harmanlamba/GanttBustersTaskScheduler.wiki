@@ -123,7 +123,14 @@ Basic Summary:
 2. Some changes were made to the Work Breakdown Structure, Network Diagram, and the Gantt Chart which were then updated in the document. 
  
 Task Allocation
+1. **Jainal:** 
+2. **Salma:** 
+3. **Harman:** 
+4. **Eric:** 
+5. **Preet:** 
+6. **Gargi:** 
 
+Next meeting date has still not been organized, this will be done soon and messaged to the group members via the Group Chat in Messenger
 
 **Minutes Taken By:** Harman
 
