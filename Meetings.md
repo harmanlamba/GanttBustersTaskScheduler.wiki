@@ -134,5 +134,17 @@ Next meeting date has still not been organized, this will be done soon and messa
 
 **Minutes Taken By:** Harman
 
+<hr>
 
+**Meeting 6** <br>
+_Date: 31/07/2019_ <br>
+_Time: 5:20 PM_ <br>
+_Topic: Design Process 1_ <br>
 
+Members attended: Everyone <br>
+
+Basic Summary:
+1. Finding inspiration for GUI graphical designs
+2. Allocating tasks (ideally design research) to sub-teams of our team to do algorithms (Salma, Gargi, Eric, Jainal) or multithreading/parallelisation (Preet, Harman)
+
+ 
