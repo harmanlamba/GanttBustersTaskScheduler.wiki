@@ -121,14 +121,6 @@ Members attended: Everyone <br>
 Basic Summary:
 1. The team met together to proof-read and double check the final report with the document
 2. Some changes were made to the Work Breakdown Structure, Network Diagram, and the Gantt Chart which were then updated in the document. 
- 
-Task Allocation
-1. **Jainal:** 
-2. **Salma:** 
-3. **Harman:** 
-4. **Eric:** 
-5. **Preet:** 
-6. **Gargi:** 
 
 Next meeting date has still not been organized, this will be done soon and messaged to the group members via the Group Chat in Messenger
 
@@ -146,7 +138,7 @@ Members attended: Everyone <br>
 Basic Summary:
 1. Finding inspiration for GUI graphical designs
 2. Allocating tasks (ideally design research) to sub-teams of our team to do algorithms (Salma, Gargi, Eric, Jainal) or multithreading/parallelisation (Preet, Harman)
-3. Decisions to look @ BBA*, A*, AO algorithms (AO is quite hard to understand)
+3. Decisions to look @ DF-BnB*, A*, AO algorithms (AO is quite hard to understand)
 
 <hr>
 
