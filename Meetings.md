@@ -146,5 +146,9 @@ Members attended: Everyone <br>
 Basic Summary:
 1. Finding inspiration for GUI graphical designs
 2. Allocating tasks (ideally design research) to sub-teams of our team to do algorithms (Salma, Gargi, Eric, Jainal) or multithreading/parallelisation (Preet, Harman)
+3. Decisions to look @ BBA*, A*, AO algorithms (AO is quite hard to understand)
+
+<hr>
+
 
  
