@@ -142,5 +142,16 @@ Basic Summary:
 
 <hr>
 
+**Meeting 7** <br>
+_Date: 01/08/2019_ <br>
+_Time: 3:00 PM_ <br>
+_Topic: Design Process 1_ <br>
 
- 
+Members attended: Harman, Jainal, Gargi, Salma, Eric<br> 
+
+Basic Summary:
+1. Researching AO algorithm implementation
+2. Decisions on other possible algorithms for scheduling
+3. Discussion on implementation - viability of algorithms and techniques
+
+<hr>
