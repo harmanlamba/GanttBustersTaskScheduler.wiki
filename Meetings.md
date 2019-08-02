@@ -145,7 +145,7 @@ Basic Summary:
 **Meeting 7** <br>
 _Date: 01/08/2019_ <br>
 _Time: 3:00 PM_ <br>
-_Topic: Design Process 1_ <br>
+_Topic: Design Process 2_ <br>
 
 Members attended: Harman, Jainal, Gargi, Salma, Eric<br> 
 
@@ -155,3 +155,20 @@ Basic Summary:
 3. Discussion on implementation - viability of algorithms and techniques
 
 <hr>
+
+**Meeting 8** <br>
+_Date: 02/08/2019_ <br>
+_Time: 3:30 PM_ <br>
+_Topic: Design Process 3_ <br>
+
+Members attended: Harman, Jainal, Salma, Eric<br> 
+
+Basic Summary:
+1. Researching IDBnb properties
+2. Researching IDA* properties: https://researchspace.auckland.ac.nz/bitstream/handle/2292/27803/whole.pdf?sequence=2https%3A%2F%2Fresearchspace.auckland.ac.nz%2Fbitstream%2Fhandle%2F2292%2F27803%2Fwhole.pdf%3Fsequence
+3. Contacting researchers for further information on scheduling search algorithm
+4. Parallelisation research
+5. Software architecture setup (JUnit, JavaFX, Pyjama) libraries
+6. IMPORTANT: Decided to implement IDA* (+ designing possible optimization techniques)
+
+<hr> 
