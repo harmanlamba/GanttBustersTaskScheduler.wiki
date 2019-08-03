@@ -181,4 +181,7 @@ Task Allocation by Next Meeting (05/08/2019)
 
 Please ensure that you are only working on the **GOOGLE PRESENTATION** and that we all don't have our own slides. 
 
+**Minutes Taken By:** Eric
+**Task Allocation By:** Harman
+
 <hr> 
