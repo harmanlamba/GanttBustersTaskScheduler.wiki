@@ -171,7 +171,7 @@ Basic Summary:
 5. Software architecture setup (JUnit, JavaFX, Pyjama) libraries
 6. IMPORTANT: Decided to implement IDA* (+ designing possible optimization techniques)
 
-Task Allocation by Next Meeting (29/07/2019)
+Task Allocation by Next Meeting (05/08/2019)
 1. **Jainal:** Work with @Salma and present the current progress  
 2. **Salma:** Work with @Jainal and present the current progress
 3. **Harman:** Work with @Eric and present the plan 
