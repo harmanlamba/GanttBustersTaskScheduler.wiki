@@ -1,4 +1,4 @@
-# Welcome to the SOFTENG 306 `Three Pairs of Musketeers` (Group 3) wiki!
+# Welcome to the SOFTENG 306 `Ganttbusters` (Group 3) wiki!
  
 **Group Members:**
 * Gargi Bansal
