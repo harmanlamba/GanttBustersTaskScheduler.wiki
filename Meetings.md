@@ -172,9 +172,9 @@ Basic Summary:
 6. IMPORTANT: Decided to implement IDA* (+ designing possible optimization techniques)
 
 Task Allocation by Next Meeting (05/08/2019)
-1. **Jainal:** Work with @Salma and present the current progress  
+1. **Jainal:** Work with @Salma and present the current progress, create UML  
 2. **Salma:** Work with @Jainal and present the current progress
-3. **Harman:** Work with @Eric and present the plan 
+3. **Harman:** Work with @Eric and present the plan, create UML
 4. **Eric:**  Work with @Harman and present the plan
 5. **Preet:** Work with @Gargi and present current troubles
 6. **Gargi:** Work with @Preet and present the current troubles
@@ -186,3 +186,55 @@ Please ensure that you are only working on the **GOOGLE PRESENTATION** and that 
 **Task Allocation By:** Harman
 
 <hr> 
+
+**Meeting 8** <br>
+_Date: 05/08/2019_ <br>
+_Time: 2:00 PM - 6:00 PM_ <br>
+_Topic: Project structure setup and IO implementation _ <br>
+
+Members attended: Everyone <br> 
+
+Basic Summary: 
+1. Implemented the UML class structure we designed.
+2. Started to implement IO Reading and Writing functionality
+
+**Minutes Taken By:** Salma
+
+**Task Allocation By:** Harman
+
+<hr>
+
+**Meeting 9** <br>
+_Date: 07/08/2019_ <br>
+_Time: 2:00 PM - 6:00 PM_ <br>
+_Topic: IO Validity handling and starting algorithm implementation _ <br>
+
+Members attended: Everyone <br> 
+
+Basic Summary: 
+1. Added a variety of validity checks for the input and output files. Had to make exceptions
+2. Started implementing the algorithm infrastructure ie Factory pattern applied (class AlgorithmBuilder)
+
+**Minutes Taken By:** Salma
+
+**Task Allocation By:** Harman
+
+<hr>
+
+**Meeting 10** <br>
+_Date: 10/08/2019_ <br>
+_Time: 10:00 AM - 4:30 PM_ <br>
+_Topic: Finalizing Milestone 1 Submission_ <br>
+
+Members attended: Everyone <br> 
+
+Basic Summary: 
+1. Commented EVERYTHING - classes, methods, in-line
+2. Unit test cases written for IO
+3. Final tweaks and locking of the branch
+
+**Minutes Taken By:** Salma
+
+**Task Allocation By:** Harman
+
+<hr>
