@@ -23,3 +23,7 @@ The AO algorithm, which involves completing an allocation of tasks onto processo
 This increased speed was caused by the algorithm eliminating the homogeneous processors problem, as well as reducing the number of repeated states which were looked over. AO proved to be more effective in these areas than the other algorithms in these areas. However, this required a large amount of overhead, meaning it would be inefficient for a small number of states. As the initial requirements suggested that only a small input this options was perhaps an inefficient algorithm for this particular problem.
 
 Furthermore, there was not very much documentation for this type of algorithm on the internet, making it difficult to research further, and also making it difficult to debug and improve further.
+
+## Final Algorithm Decision (IDA*)
+
+The IDA* algorithm was chosen to be implemented. This was because of the time performance it offered (for both large and small options), combined with its extensive online documentation. Finally, being able to remove the homogeneous state issue and duplicate states more easily than depth first branch and bound made it the best option.
