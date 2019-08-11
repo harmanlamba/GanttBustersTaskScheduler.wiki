@@ -16,7 +16,7 @@
 * Special case containing details of the graph currently will be ignored <br>
 
 ## I/O Command Line <br>
-I/O command line consist of getting input arguments via the command line. This in it-self is not hard, though the majority of the code goes into checking/validating and parsing the input correctly so that the other classes can use the input given by the user.  Initially, the input arguments from Main() are passed to our method `validateAndParseInput()`, which is taken care of by the IO object. <br>
+I/O command line consist of getting input arguments via the command line. This in it-self is not hard, though the majority of the code goes into checking/validating and parsing the input correctly so that the other classes can use the input given by the user.  Initially, the input arguments from `main()` are passed to our method `validateAndParseInput()`, which is taken care of by the IO object. <br>
 
 **This method primarily focuses on:**
 * Checking and ensuring that the number of processors on your computer do not exceed the input amount
