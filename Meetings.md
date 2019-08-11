@@ -28,7 +28,7 @@ What will we use?
 
 <hr>
 
-**Meeting 2** <br>
+## Meeting 2
 _Date: 25/07/2019_ <br>
 _Time: 10:00 AM - 12:00 PM_ <br>
 _Topic: Planning Project 2_ <br>
@@ -51,7 +51,7 @@ Important Notes for the next meeting and dates:
 
 <hr>
 
-**Meeting 3** <br>
+## Meeting 3
 _Date: 26/07/2019_ <br>
 _Time: 3:00 PM - 5:00 PM_ <br>
 _Topic: Planning Project 3_ <br>
@@ -83,7 +83,7 @@ Task Allocation by Next Meeting (28/07/2019)
 
 <hr>
 
-**Meeting 4** <br>
+## Meeting 4
 _Date: 28/07/2019_ <br>
 _Time: 12:00 PM +_ <br>
 _Topic: Planning Project 4_ <br>
@@ -111,7 +111,7 @@ Task Allocation by Next Meeting (29/07/2019)
 
 <hr>
 
-**Meeting 5** <br>
+## Meeting 5
 _Date: 29/07/2019_ <br>
 _Time: 13:00_ <br>
 _Topic: Proof Reading and A1 submission_ <br>
@@ -128,7 +128,7 @@ Next meeting date has still not been organized, this will be done soon and messa
 
 <hr>
 
-**Meeting 6** <br>
+## Meeting 6
 _Date: 31/07/2019_ <br>
 _Time: 5:20 PM_ <br>
 _Topic: Design Process 1_ <br>
@@ -142,7 +142,7 @@ Basic Summary:
 
 <hr>
 
-**Meeting 7** <br>
+## Meeting 7
 _Date: 01/08/2019_ <br>
 _Time: 3:00 PM_ <br>
 _Topic: Design Process 2_ <br>
@@ -156,7 +156,7 @@ Basic Summary:
 
 <hr>
 
-**Meeting 8** <br>
+## Meeting 8
 _Date: 02/08/2019_ <br>
 _Time: 3:30 PM_ <br>
 _Topic: Design Process 3_ <br>
@@ -187,7 +187,7 @@ Please ensure that you are only working on the **GOOGLE PRESENTATION** and that 
 
 <hr> 
 
-**Meeting 8** <br>
+## Meeting 9
 _Date: 05/08/2019_ <br>
 _Time: 2:00 PM - 6:00 PM_ <br>
 _Topic: Project structure setup and IO implementation _ <br>
@@ -204,7 +204,7 @@ Basic Summary:
 
 <hr>
 
-**Meeting 9** <br>
+## Meeting 10
 _Date: 07/08/2019_ <br>
 _Time: 2:00 PM - 6:00 PM_ <br>
 _Topic: IO Validity handling and starting algorithm implementation _ <br>
@@ -221,7 +221,7 @@ Basic Summary:
 
 <hr>
 
-**Meeting 10** <br>
+## Meeting 11
 _Date: 10/08/2019_ <br>
 _Time: 10:00 AM - 4:30 PM_ <br>
 _Topic: Finalizing Milestone 1 Submission_ <br>
@@ -232,6 +232,7 @@ Basic Summary:
 1. Commented EVERYTHING - classes, methods, in-line
 2. Unit test cases written for IO
 3. Final tweaks and locking of the branch
+4. Fixed output IO bug where output file is written w/o input
 
 **Minutes Taken By:** Salma
 
