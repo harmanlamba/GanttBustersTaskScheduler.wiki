@@ -12,5 +12,12 @@ The basic classes are as follows:
 Thought was also put into deciding design patterns to utilise. For example, the builder design pattern was used to instantiate the algorithm. This allows different algorithm types to be easily instantiated based on the input conditions.
 
 ## Build Tools
+Used Maven for predictable compiles and external project dependency management.   
+This allows the auto code checker to run on Github by compiling via the rules defined on pom.xml.   
+Maven also provides clean jar packaging for each milestone release.   
 
 ## Additional Libraries
+1. JUnit - To implement unit test cases.
+2. OpenJFX - Provides additional graphics tools in addition to JavaFX to allow for more control over the creation of the GUI.
+3. Pyjama - Will be utilised to implement parallelization for the future milestone where our algorithm optimizes the use of all cores.
+4. JGraphT - Library for encapsulating the input data as a graph which allows us to perform graph related method calls on the data.  
