@@ -1,4 +1,4 @@
-# UML
+## UML
 
 The Software Architecture for this application was based on Object Oriented Principles, as we are using Java. The main goal was to decrease coupling and increase cohesion. Moreover, other goals of the Software Architecture were to have encapsulation, information hiding, and a good level of abstraction. 
 
@@ -11,6 +11,6 @@ The basic classes are as follows:
 
 Thought was also put into deciding design patterns to utilise. For example, the builder design pattern was used to instantiate the algorithm. This allows different algorithm types to be easily instantiated based on the input conditions.
 
-# Build Tools
+## Build Tools
 
-# Additional Libraries
+## Additional Libraries
