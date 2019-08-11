@@ -5,19 +5,10 @@ _Topic: Planning Project 1_ <br>
 
 Members attended: Everyone <br> 
 
-Programming 
-1. Please comment your code. Please.
-2. Pascal cases for class names, Camel cases for variable + methods
-3. Do _camelCase field names. Having this.FIELD implementation is optional but not required...
-
-Github rules: 
-1. Commit messages address/ includes the relevant issues number(s)
-2. Do not merge directly - use pull requests for review.
-_Reviewer please write a comment if the pull request is not approved and return it back to the original author. Reasons to not approve the request include (Merge Conflict, Not Following Conventions, Redundant Code, etc...)_
-3. User stories is a subset of issues
-4. Use branches please (remember to prune your branches)
-5. Do consistent null checks (Use GuardNull Extension Methods)
-6. Asserts are good - regular code to test (Leave Asserts for production code)
+Basic summary:
+1. Created code practices
+2. Created git practices
+3. Created general team practices
 
 What will we use? 
 1. Java + JavaFXML (scenebuilder)
