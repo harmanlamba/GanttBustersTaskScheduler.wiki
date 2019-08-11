@@ -15,6 +15,11 @@ However, it still has the homogeneous states issues which was addressed earlier;
 
 ## IDA*
 
+The iterative deepening A* algorithm involves making iterations of depth first search, utilising a lower bound as a stopping point. This lower bound is incremented on failure to find a solution. This continues until a solution is found.
+
+This algorithm also offers a reduced memory requirement, and increased time performance from the basic A* algorithms. This is because the lower limit reduces the time spent examining states which will not be currently optimal (for the current iteration).
+
+IDA* also provides easy methods to solve the homogeneous processor and the duplicate state issues outlined above. The group was able to find an article which included pseudocode detailing how to do this.
 
 ## AO
 
