@@ -1,4 +1,4 @@
-##**Meeting 1** <br>
+## Meeting 1
 _Date: 24/07/2019_ <br>
 _Time: 3:00 PM - 5:30 PM_ <br>
 _Topic: Planning Project 1_ <br>
