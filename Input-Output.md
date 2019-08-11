@@ -1,4 +1,4 @@
-# I/O Files <br>
+## I/O Files <br>
 **Input/Output files consist of .dot files, which contain the following:**
 * Initial initiation line
 * Middle lines consisting of node and edge declaration and their respective weights (A (
@@ -15,7 +15,7 @@
 * Last line must match the format (`}`)
 * Special case containing details of the graph currently will be ignored <br>
 
-# I/O Command Line <br>
+## I/O Command Line <br>
 
 
 
