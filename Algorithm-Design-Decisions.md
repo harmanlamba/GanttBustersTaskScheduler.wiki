@@ -1,8 +1,10 @@
-## Foreword
+# Foreword
 
 While researching the different options of algorithms to implement, such as A*, DFS and BFS algorithms, a number of issues were recognized. These algorithms all require an increasingly large amount of memory space on large inputs. Furthermore, they all visited repeated states and did not provide any easy solutions for the homogeneous processor problem (all processors are equivalent so scheduling the same task partitions onto different processors is not required to be explored). As a result, this increases the amount of time required for these algorithms to solve the task scheduling problem.
 
 More complex algorithms were researched; these were depth-first branch and bound, IDA* and AO
+
+# Researched Algorithm Findings
 
 ## Depth First Branch and Bound
 
@@ -29,6 +31,6 @@ This increased speed was caused by the algorithm eliminating the homogeneous pro
 
 Furthermore, there was not very much documentation for this type of algorithm on the internet, making it difficult to research further, and also making it difficult to debug and improve further.
 
-## Final Algorithm Decision (IDA*)
+# Final Algorithm Decision (IDA*)
 
 The IDA* algorithm was chosen to be implemented. This was because of the time performance it offered (for both large and small options), combined with its extensive online documentation. Finally, being able to remove the homogeneous state issue and duplicate states more easily than depth first branch and bound made it the best option.
