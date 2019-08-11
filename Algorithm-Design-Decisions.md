@@ -6,6 +6,12 @@ More complex algorithms were researched; these were depth-first branch and bound
 
 ## Depth First Branch and Bound
 
+The depth first branch and bound algorithm was the first researched. This algorithm involved running a depth first search, 
+adding tasks to the solution space with the inclusion of bounding techniques to remove the need to search through states which are already determined to be non-optimal.
+
+As the algorithm progresses through the states in a depth first manner, it offers a significant reduction in memory from an A* implementation. Furthermore, the bounding techniques applied significantly increased the performance time.
+
+However, it still has the homogeneous states issues which was addressed earlier; due to the depth-first nature, this is difficult to deal with in this algorithm.
 
 ## IDA*
 
