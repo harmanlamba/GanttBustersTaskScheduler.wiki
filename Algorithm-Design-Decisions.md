@@ -34,4 +34,4 @@ Furthermore, there was not very much documentation for this type of algorithm on
 
 ## Final Algorithm Decision (BBA*)
 
-The BBA* algorithm was chosen to be implemented. This was because of the time performance it offered (for both large and small options), combined with its extensive online documentation. Finally, being able to remove the homogeneous state issue and duplicate states more easily than depth first branch and bound made it the best option.
+The BBA* algorithm was chosen to be implemented. This was because of the time performance it offered (for both large and small options), combined with its extensive online documentation. Finally, being able to remove the homogeneous state issue and duplicate states made it the best option.
