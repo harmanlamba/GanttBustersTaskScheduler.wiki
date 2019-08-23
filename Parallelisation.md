@@ -1,0 +1,2 @@
+# Introduction
+Upon implementing IDA Star for our task scheduling algorithm, we were quick to realise that only one thread was being used at a given instance to compute the optimal algorithm. The idea of parallelisation
