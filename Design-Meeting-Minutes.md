@@ -195,7 +195,7 @@ Please ensure that you are only working on the **GOOGLE PRESENTATION** and that 
 ## Meeting 9
 _Date: 05/08/2019_ <br>
 _Time: 2:00 PM - 6:00 PM_ <br>
-_Topic: Project structure setup and IO implementation _ <br>
+_Topic: Project structure setup and IO implementation_ <br>
 
 Members attended: Everyone <br> 
 
@@ -212,7 +212,7 @@ Basic Summary:
 ## Meeting 10
 _Date: 07/08/2019_ <br>
 _Time: 2:00 PM - 6:00 PM_ <br>
-_Topic: IO Validity handling and starting algorithm implementation _ <br>
+_Topic: IO Validity handling and starting algorithm implementation_ <br>
 
 Members attended: Everyone <br> 
 
@@ -275,12 +275,10 @@ Basic Summary:
 
 <hr>
 
-<hr>
-
 ## Meeting 14
 _Date: 20/08/2019_ <br>
 _Time: 3:00 PM - 4:30 PM_ <br>
-_Topic: Validation Phase _ <br>
+_Topic: Validation Phase_ <br>
 
 Basic Summary: 
 1. Short meeting with Salma, Gargi, Jainal to talk about approach to verification, validation and testification.
@@ -290,7 +288,6 @@ Basic Summary:
 **Minutes Taken By:** Salma
 
 **Task Allocation By:** Harman
-
 
 <hr>
 
