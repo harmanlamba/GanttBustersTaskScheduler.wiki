@@ -32,6 +32,6 @@ This increased speed was caused by the algorithm eliminating the homogeneous pro
 Furthermore, there was not very much documentation for this type of algorithm on the internet, making it difficult to research further, and also making it difficult to debug and improve further.
 
 
-## Final Algorithm Decision (BBA)
+## Final Algorithm Decision (BBA*)
 
 The BBA* algorithm was chosen to be implemented. This was because of the time performance it offered (for both large and small options), combined with its extensive online documentation. Finally, being able to remove the homogeneous state issue and duplicate states made it the best option.
