@@ -279,11 +279,11 @@ Basic Summary:
 
 ## Meeting 14
 _Date: 20/08/2019_ <br>
-_Time: 3:00 PM - 3:30 PM_ <br>
-_Topic: _ <br>
+_Time: 3:00 PM - 4:30 PM_ <br>
+_Topic: Validation Phase _ <br>
 
 Basic Summary: 
-1. Short meeting with Salma, Gargi, Jainal to talk about approach to test classes as in design. 
+1. Short meeting with Salma, Gargi, Jainal to talk about approach to verification, validation and testification.
 2. Decided to mirror the project structure for test classes, Boundary Value Analysis test cases for file IO tests, and optimal schedule checking tasks for our range or algorithms and input dot files
 3. Salma assigned to implement
 
@@ -294,7 +294,7 @@ Basic Summary:
 
 <hr>
 
-## Meeting 14
+## Meeting 15
 _Date: 24/08/2019_ <br>
 _Time: 3:00 PM - 6:00 PM_ <br>
 _Topic: Finalising the Milestone 2 Submission_ <br>
