@@ -242,5 +242,52 @@ Basic Summary:
 **Minutes Taken By:** Salma
 
 **Task Allocation By:** Harman
+<hr>
+
+## Meeting 12
+_Date: 16/08/2019_ <br>
+_Time: 11:30 AM - 8:00 PM_ <br>
+_Topic: The birth of the GUI and the growing up of the Algorithm_ <br>
+
+Basic Summary: 
+1. [Harman, Eric] - Went over UI sketches made in the design phase and thought about the valuable info we now know from implementing the algorithm. For example, decided to add branches pruned stat.
+2. [Salma, Gargi, Jainal] - Made leaps and bounds on IDA* - pair programming baby!
+3. [Preet] - Started working on parallelising the IDA* algorithm with explanations of the algorithm from Gargi
+
+**Minutes Taken By:** Salma
+
+**Task Allocation By:** Harman
+
+<hr>
+
+## Meeting 13
+_Date: 21/08/2019_ <br>
+_Time: 11:00 AM - 2:00 PM_ <br>
+_Topic: The thick of parallelisation and refining the GUI _ <br>
+
+Basic Summary: 
+1. Parallelised IDA* has been implemented by Gargi and Preet, now debugging it. Assigned Salma to help debugging.
+2. Extreme makeover GUI edition - ie further styling discussed and assigned.
+
+**Minutes Taken By:** Salma
+
+**Task Allocation By:** Harman
+
+<hr>
+
+## Meeting 14
+_Date: 24/08/2019_ <br>
+_Time: 3:00 PM - 6:00 PM_ <br>
+_Topic: Finalising the Milestone 2 Submission_ <br>
+
+Basic Summary: 
+1. Final testing for bugs and assigning bug fixes for minor GUI issues (Harman, Eric)
+2. Decided to use BBA* algorithm instead of IDA* becuase IDA* parallelised was failing for some cases
+3. Documentation, commenting and clean-up of code assigned 
+4. Decided to refactor the long MainController class (Eric)
+
+**Minutes Taken By:** Salma
+
+**Task Allocation By:** Harman
 
 <hr>
