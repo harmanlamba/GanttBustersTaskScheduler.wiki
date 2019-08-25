@@ -1,3 +1,4 @@
+![](https://i.imgur.com/sLNEchz.jpg)
 ## Welcome to the GanttBusters (Group 3) Wiki!
 
 __Project Description:__ <br>
@@ -10,4 +11,3 @@ This project is about developing a branch-and-bound type algorithm that solves t
 * Eric Leung
 * Preet Patel
 * Salma Sanad
-
