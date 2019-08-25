@@ -263,7 +263,7 @@ Basic Summary:
 ## Meeting 13
 _Date: 21/08/2019_ <br>
 _Time: 11:00 AM - 2:00 PM_ <br>
-_Topic: The thick of parallelisation and refining the GUI _ <br>
+_Topic: The thick of parallelisation and refining the GUI_ <br>
 
 Basic Summary: 
 1. Parallelised IDA* has been implemented by Gargi and Preet, now debugging it. Assigned Salma to help debugging.
