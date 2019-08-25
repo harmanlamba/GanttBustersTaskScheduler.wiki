@@ -10,6 +10,6 @@
 * It became clear during the optimisation of the algorithm that we'd like to display the branch pruning stats and memory usage stats in the visualisation, too.
 
 ## Testing Phase
-The team played around with the implementation and reported many bugs and stylistic issued! Examples are below.
+The team played around with the implementation and reported many bugs and stylistic issues. A couple of examples are listed below.
 * The infamous GraphStreme node "jiggling" issue. Nodes start vibrating like jelly if you move them around too much
 * Rethought colouring choices after seeing how hard it was to distinguish between processor colours. Fixed this issue by ensuring the generated colours would highly contrast each other.
