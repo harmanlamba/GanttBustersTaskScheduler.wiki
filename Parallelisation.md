@@ -1,4 +1,4 @@
-# Introduction
+# Our Approach
 Upon implementing IDA Star for our task scheduling algorithm, we were quick to realise that only one thread was being used at a given instance to compute the optimal algorithm. The idea of parallelisation couldn't be applied well to IDA* so we stiched to BBA*.
 
 BBA* parallelisation works by having a parent algorithm that creates a child BBA* algorithm instance per processor for parallelisation. Each instance runs on its own thread and takes 1 lower bound value. The parent algorithm instance is like a controller which gets updated with the best cost solutions found in all children. When it gets the best cost solution, all threads terminate and the optimal solution is found.
