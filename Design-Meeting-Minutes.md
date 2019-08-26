@@ -301,6 +301,7 @@ Basic Summary:
 2. Decided to use BBA* algorithm instead of IDA* becuase IDA* parallelised was failing for some cases
 3. Documentation, commenting and clean-up of code assigned 
 4. Decided to refactor the long MainController class (Eric)
+5. Logo graphics for branding created by Preet
 
 **Minutes Taken By:** Salma
 
