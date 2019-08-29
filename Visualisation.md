@@ -26,9 +26,18 @@ The design phase includes:
 * It became clear during the optimisation of the algorithm that we'd like to display the branch pruning stats and memory usage stats in the visualisation, too.
 * Spent time stylizing the GUI to give a unique finish.
 
+* Implementation of the Gantt Chart using `extends XYCharts` was inspired by the following [LINK](https://stackoverflow.com/questions/27975898/gantt-chart-from-scratch). The length of the task plot, style class for colours of the task and the task's ID are used to instantiate a Plot `Properties` object to plot onto the XY chart:
+`        public Properties(long lengthMs, String style, String taskId) {
+            super();
+            _length = lengthMs;
+            _styleClass = "gantt-border";
+            _taskId = taskId;`
+
+
 ## Testing Phase
 The team played around with the implementation and reported many bugs and stylistic issues. A couple of examples are listed below.
 * The infamous GraphStreme node "jiggling" issue. Nodes start vibrating like jelly if you move them around too much
 * Rethought colouring choices after seeing how hard it was to distinguish between processor colours. Fixed this issue by ensuring the generated colours would highly contrast each other.
 * Concurrency of threads issues were found -> Algorithm would start before the GUI would start, causing timing issue. Fixed by providing enforced ordering and recreating the timer interfaces to be more flexible with the changes. 
 * Initial styling was a simple black text on white which did not stand out -> Added personalized darker version with team logo and team colours. 
+
