@@ -4,5 +4,5 @@
 ## Network Diagram (ND):
 ![ND](https://i.ibb.co/Q6xzf6v/nd.png)
 
-##Gantt Chart
+## Gantt Chart (GC):
 ![GC](https://i.ibb.co/qCZ9KVb/gc.png)
