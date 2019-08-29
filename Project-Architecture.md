@@ -11,6 +11,9 @@ The basic classes are as follows:
 
 Thought was also put into deciding design patterns to utilise. For example, the builder design pattern was used to instantiate the algorithm. This allows different algorithm types to be easily instantiated based on the input conditions.
 
+## UML Diagram (created in IntelliJ UML):
+![UML](https://i.ibb.co/8B0t5Fg/diagram.png)
+
 ## Build Tools
 Used Maven for predictable compiles and external project dependency management.   
 This allows the auto code checker to run on Github by compiling via the rules defined on pom.xml.   
