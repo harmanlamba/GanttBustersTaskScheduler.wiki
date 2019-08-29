@@ -11,7 +11,7 @@
 ## Design Phase
 The design phase includes:
 * Designing the draft mockup(s) and its components for implementation:
-![Mockup](https://imgur.com/a/fS2Kk0B/mockup.png)
+![Mockup](https://i.ibb.co/mvSwv7P/mockup.png)
 
 * We decided on three main views: The input graph being searched, the Gantt Chart of the current schedule and a table of the schedule information. 
 * Basic stats agreed upon: Time elapsed, thread count (for parallelization), processor count (for task scheduling), Nodes changing colour to represent them being searched by the algorithm. 
