@@ -13,7 +13,7 @@ As the algorithm progresses through the states in a depth first manner, it offer
 
 It still has the homogeneous states issues which was addressed earlier; however, this can be dealt with by introducing additional features to the algorithm.
 
-### IDA*
+## IDA*
 
 The iterative deepening A* algorithm involves making iterations of depth first search, utilising a lower bound as a stopping point. This lower bound is incremented on failure to find a solution. This continues until a solution is found.
 
@@ -23,7 +23,7 @@ IDA* also provides easy methods to solve the homogeneous processor and the dupli
 
 However, the algorithm is slightly more difficult to implement than BBA*.
 
-### AO
+## AO
 
 The AO algorithm, which involves completing an allocation of tasks onto processors step, followed by ordering the tasks on each allocation, was a unique and complex algorithm. The main benefit the algorithm provided was the speed of operation on larger inputs.
 
@@ -32,6 +32,6 @@ This increased speed was caused by the algorithm eliminating the homogeneous pro
 Furthermore, there was not very much documentation for this type of algorithm on the internet, making it difficult to research further, and also making it difficult to debug and improve further.
 
 
-### Final Algorithm Decision (BBA*)
+## Final Algorithm Decision (BBA*)
 
 The BBA* algorithm was chosen to be implemented. This was because of the time performance it offered (for both large and small options), combined with its extensive online documentation. Finally, being able to remove the homogeneous state issue and duplicate states made it the best option.
