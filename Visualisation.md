@@ -33,6 +33,7 @@ public Properties(long lengthMs, String style, String taskId) {
      _length = lengthMs;
      _styleClass = "gantt-border";
      _taskId = taskId;
+}
 ```
 
 
