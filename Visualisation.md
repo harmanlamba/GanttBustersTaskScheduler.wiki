@@ -27,11 +27,13 @@ The design phase includes:
 * Spent time stylizing the GUI to give a unique finish.
 
 * Implementation of the Gantt Chart using `extends XYCharts` was inspired by the following [LINK](https://stackoverflow.com/questions/27975898/gantt-chart-from-scratch). The length of the task plot, style class for colours of the task and the task's ID are used to instantiate a Plot `Properties` object to plot onto the XY chart:
-`        public Properties(long lengthMs, String style, String taskId) {
-            super();
-            _length = lengthMs;
-            _styleClass = "gantt-border";
-            _taskId = taskId;`
+```java
+public Properties(long lengthMs, String style, String taskId) {
+     super();
+     _length = lengthMs;
+     _styleClass = "gantt-border";
+     _taskId = taskId;
+```
 
 
 ## Testing Phase
