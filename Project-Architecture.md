@@ -16,7 +16,10 @@ The basic classes are as follows:
 Thought was put into deciding design patterns to utilize. For example, the builder design pattern was used to instantiate the algorithm. This allows different algorithm types to be easily instantiated based on the input conditions.
 
 ## UML Diagram:
-![UML](https://i.ibb.co/Lz6vgHd/diagram.png)
+![UML](https://i.ibb.co/8j7yjvZ/Gantt-Busters-UML.png)
+
+## IntelliJ Non dependencies final UML implementation:
+![UMLIntelliJ](https://i.ibb.co/Lz6vgHd/diagram.png)
 
 ## Build Tools
 Used Maven for predictable compiles and external project dependency management.   
