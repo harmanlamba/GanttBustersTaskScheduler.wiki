@@ -35,3 +35,16 @@ Furthermore, there was not very much documentation for this type of algorithm on
 ## Final Algorithm Decision (BBA*)
 
 The BBA* algorithm was chosen to be implemented. This was because of the time performance it offered (for both large and small options), combined with its extensive online documentation. Finally, being able to remove the homogeneous state issue and duplicate states made it the best option.
+
+## Pseudocode for Base BBA*
+```java
+BBA* Base
+Initialise bestState to null
+Initialise upperBound to sum of all task weights
+Compute list of free tasks
+
+For t in list of free tasks
+	Recursive (t, 0)
+
+Return bestState
+```
