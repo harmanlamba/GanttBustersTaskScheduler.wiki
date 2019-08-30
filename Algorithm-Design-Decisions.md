@@ -48,3 +48,22 @@ For t in list of free tasks
 
 Return bestState
 ```
+## Recursive function for BBA
+```java
+If cost of allocation less than upperBound
+Assign task to processor at earliest possible start time
+Recompute list of free tasks
+
+If current allocation has not been computed before
+		If current solution contains all nodes and cost below :
+			// New solution with a lower cost has been found
+			Reassign upperBound and bestState
+	
+		For t in list of free tasks
+			For p is between 0 and number of processors
+				// Makes recursive call
+				Recursive (t, p)
+	
+Sanitise Schedule (Backtrack) to allocation prior to adding task
+Recompute list of free tasks
+```
