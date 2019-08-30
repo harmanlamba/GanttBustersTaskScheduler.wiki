@@ -39,7 +39,6 @@ File parentFolder = file.getParentFile();
 if(parentFolder != null){
     parentPath = parentFolder.getAbsolutePath();
 }
-
 String[] fileNameSplit = file.getName().split("\\.");
 nameOfInputFile = parentPath + "/" + file.getName();
 nameOfOutputFile = fileNameSplit[0] + "-output.dot";
