@@ -15,12 +15,13 @@
 * Last line must match the format (`}`)
 * Special case containing details of the graph currently will be ignored <br>
 
+* In general, Java constants have been used to refer to the regex specifics mentioned above:
 ```java
-    private static final String RGX_NODE = "\t([a-zA-Z0-9]+)\t \\[Weight=([0-9]+)];";
-    private static final String RGX_EDGE = "\t([a-zA-Z0-9]+) -> ([a-zA-Z0-9]+)\t \\[Weight=([0-9]+)];";
-    private static final String RGX_FIRST_LINE = "digraph \".*\" \\{";
-    private static final String RGX_STARTGRAPH_LINE = "\tgraph \\[.*";
-    private static final String RGX_ENDGRAPH_LINE = "\t\\];";
+private static final String RGX_NODE = "\t([a-zA-Z0-9]+)\t \\[Weight=([0-9]+)];";
+private static final String RGX_EDGE = "\t([a-zA-Z0-9]+) -> ([a-zA-Z0-9]+)\t \\[Weight=([0-9]+)];";
+private static final String RGX_FIRST_LINE = "digraph \".*\" \\{";
+private static final String RGX_STARTGRAPH_LINE = "\tgraph \\[.*";
+private static final String RGX_ENDGRAPH_LINE = "\t\\];";
 ```
 
 ## I/O Command Line <br>
