@@ -15,6 +15,14 @@
 * Last line must match the format (`}`)
 * Special case containing details of the graph currently will be ignored <br>
 
+```java
+    private static final String RGX_NODE = "\t([a-zA-Z0-9]+)\t \\[Weight=([0-9]+)];";
+    private static final String RGX_EDGE = "\t([a-zA-Z0-9]+) -> ([a-zA-Z0-9]+)\t \\[Weight=([0-9]+)];";
+    private static final String RGX_FIRST_LINE = "digraph \".*\" \\{";
+    private static final String RGX_STARTGRAPH_LINE = "\tgraph \\[.*";
+    private static final String RGX_ENDGRAPH_LINE = "\t\\];";
+```
+
 ## I/O Command Line <br>
 I/O command line consist of getting input arguments via the command line. This in it-self is not hard, though the majority of the code goes into checking/validating and parsing the input correctly so that the other classes can use the input given by the user.  Initially, the input arguments from `main()` are passed to our method `validateAndParseInput()`, which is taken care of by the IO object. <br>
 
