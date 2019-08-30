@@ -33,8 +33,8 @@ I/O command line consist of getting input arguments via the command line. This i
 * Checking to see if file extensions have been given, in the case that they are not file extensions are added
 * Checking to see if the arguments are in the right order and the usage of the Jar file is correct
 
-* To get the user command line + to parse into separate sections for evaluation:
-'''java
+* Generally -> To get the user command line + to parse into separate sections for evaluation:
+```java
 File parentFolder = file.getParentFile();
 if(parentFolder != null){
     parentPath = parentFolder.getAbsolutePath();
@@ -43,5 +43,5 @@ String[] fileNameSplit = file.getName().split("\\.");
 nameOfInputFile = parentPath + "/" + file.getName();
 nameOfOutputFile = fileNameSplit[0] + "-output.dot";
 nameOfOutputFile = parentPath + "/" + nameOfOutputFile;
-'''
+```
 
